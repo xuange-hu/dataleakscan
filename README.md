@@ -1,6 +1,6 @@
 # dataleakscan
 
-****数据集里混进了手机号、邮箱、私钥和 token 吗？dataleakscan 静态扫 JSONL 样本，把 PII 与密钥残留按字段和行号分级点名。**** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
+**数据集里混进了手机号、邮箱、私钥和 token 吗？dataleakscan 静态扫 JSONL 样本，把 PII 与密钥残留按字段和行号分级点名。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
 
