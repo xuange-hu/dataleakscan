@@ -6,20 +6,26 @@
 
 ```bash
 cd dataleakscan
-python -m pip install -e .
+python -m pip install "dataleakscan @ git+https://github.com/xuange-hu/dataleakscan@v1"
 python -m dataleakscan --data config/data.jsonl
 python -m dataleakscan --data config/data.jsonl --format json
 python -m dataleakscan --data config/data.jsonl --fail-on high
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 dataleakscan report
   scanned   : 3
   findings  : 4
-  [critical  ] DL001 data.jsonl:2 private key material
+  [critical] DL001 data.jsonl:2 private key material
              evidence: -----BEGIN RSA PRIVATE KEY-----
+  [high    ] DL002 data.jsonl:3 API token or secret
+             evidence: sk-abcdefghijklmnopqrstuvwxyz
+  [medium  ] DL003 data.jsonl:3 phone number
+             evidence: 13812345678
+  [low     ] DL004 data.jsonl:1 email address
+             evidence: alice@example.com
 ```
 
 ## 规则表
